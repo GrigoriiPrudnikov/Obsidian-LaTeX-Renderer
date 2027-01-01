@@ -1,5 +1,6 @@
 .latex-block {
 	position: relative;
+	font-size: var(--latex-block-scale, 100%);
 	padding: 0.25em 0;
 }
 .latex-block-display {
