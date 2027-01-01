@@ -1,0 +1,9 @@
+{
+  "id": "latex-math-blocks",
+  "name": "LaTeX Math Blocks",
+  "version": "1.0.0",
+  "minAppVersion": "1.0.0",
+  "description": "Render ```latex code blocks (e.g. from LLM answers) as math.",
+  "author": "",
+  "isDesktopOnly": false
+}
